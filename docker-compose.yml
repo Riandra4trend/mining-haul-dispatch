@@ -1,0 +1,25 @@
+name: mining-haul-dispatch
+
+services:
+  dispatch:
+    build:
+      context: .
+      args:
+        APP_VERSION: ${APP_VERSION:-0.1.0}
+    image: mining-haul-dispatch:${APP_VERSION:-0.1.0}
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      APP_ENV: production
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      LIVE_POLICY: ${LIVE_POLICY:-dynamic_fuel_ramp}
+      REPLAY_SPEED: ${REPLAY_SPEED:-20}
+      REPLAY_START_MIN: ${REPLAY_START_MIN:-255}
+      COMPARISON_REPLICATIONS: ${COMPARISON_REPLICATIONS:-10}
+    volumes:
+      - dispatch-data:/repo/data
+    restart: unless-stopped
+    mem_limit: 768m
+
+volumes:
+  dispatch-data:

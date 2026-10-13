@@ -1,0 +1,72 @@
+.board {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: var(--space-3);
+}
+
+.face {
+	padding: var(--space-3) var(--space-4);
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+}
+
+.faceHead {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: var(--space-2);
+}
+
+.faceName {
+	font-weight: 600;
+}
+
+.faceMeta {
+	font-size: var(--text-xs);
+	color: var(--color-muted);
+}
+
+.bars {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.barRow {
+	display: grid;
+	grid-template-columns: 56px minmax(0, 1fr) 76px;
+	align-items: center;
+	gap: var(--space-2);
+	font-size: var(--text-xs);
+	color: var(--color-muted);
+}
+
+.barTrack {
+	height: 8px;
+	border-radius: var(--radius-pill);
+	background: var(--color-sand-deep);
+	overflow: hidden;
+}
+
+.barPlan {
+	height: 100%;
+	background: var(--color-flow);
+}
+
+.barActual {
+	height: 100%;
+	background: var(--color-primary);
+}
+
+.barValue {
+	font-family: var(--font-mono);
+	color: var(--color-ink);
+	text-align: right;
+}
+
+@media (max-width: 1280px) {
+	.board {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}

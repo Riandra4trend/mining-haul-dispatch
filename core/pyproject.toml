@@ -1,0 +1,23 @@
+[project]
+name = "haul-core"
+version = "0.1.0"
+description = "Haul road graph, two-stage dispatch, fuel scheduling, ramp reservations, payload policy and shift simulation"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy>=2.1",
+  "scipy>=1.14",
+  "simpy>=4.1",
+  "networkx>=3.4",
+  "pydantic>=2.9",
+]
+
+[project.scripts]
+haul-sim = "haul_core.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12,<0.13"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "haul_core"
+module-root = ""

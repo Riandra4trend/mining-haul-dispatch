@@ -1,0 +1,141 @@
+.charts {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: var(--space-3);
+}
+
+.chartCard {
+	padding: var(--space-3) var(--space-4);
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+}
+
+.chartTitle {
+	font-size: var(--text-sm);
+	font-weight: 600;
+}
+
+.chart {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+.label {
+	font-size: 12px;
+	fill: var(--color-ink);
+}
+
+.value {
+	font-family: var(--font-mono);
+	font-size: 12px;
+	fill: var(--color-muted);
+}
+
+.axis {
+	stroke: var(--color-sand-line);
+}
+
+.whisker {
+	stroke: var(--color-ink);
+	stroke-width: 2;
+}
+
+.dotfixed {
+	fill: var(--color-muted);
+}
+
+.dotdynamic {
+	fill: var(--color-flow);
+}
+
+.dotdynamic_fuel_ramp {
+	fill: var(--color-primary);
+}
+
+.dotdynamic_fuel {
+	fill: var(--color-warning);
+}
+
+.dotdynamic_ramp {
+	fill: var(--color-ink);
+}
+
+.method {
+	color: var(--color-muted);
+	font-size: var(--text-sm);
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+}
+
+.facts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-2);
+}
+
+.table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: var(--text-sm);
+}
+
+.table th {
+	text-align: left;
+	font-size: var(--text-xs);
+	color: var(--color-muted);
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	padding: var(--space-2) var(--space-4);
+	border-bottom: 1px solid var(--color-sand-line);
+	background: var(--color-surface-muted);
+}
+
+.table td {
+	padding: var(--space-2) var(--space-4);
+	border-bottom: 1px solid var(--color-sand-line);
+}
+
+.num {
+	font-family: var(--font-mono);
+	text-align: right;
+	white-space: nowrap;
+}
+
+.table th.num {
+	font-family: var(--font-sans);
+}
+
+.tableNote {
+	padding: var(--space-3) var(--space-4) 0;
+	color: var(--color-muted);
+	font-size: var(--text-sm);
+}
+
+.progress {
+	height: 8px;
+	border-radius: var(--radius-pill);
+	background: var(--color-sand-deep);
+	overflow: hidden;
+	margin-top: var(--space-3);
+}
+
+.progressFill {
+	height: 100%;
+	background: var(--color-flow);
+	transition: width 0.4s ease;
+}
+
+@media (max-width: 1100px) {
+	.charts {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 640px) {
+	.charts {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

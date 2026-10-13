@@ -1,0 +1,81 @@
+.truck {
+	cursor: pointer;
+	transition: transform 0.55s linear;
+}
+
+.truckBody {
+	stroke-width: 8;
+}
+
+.loaded {
+	fill: var(--color-primary);
+	stroke: var(--color-surface);
+}
+
+.empty {
+	fill: var(--color-surface);
+	stroke: var(--color-primary);
+}
+
+.waiting {
+	fill: var(--color-warning-soft);
+	stroke: var(--color-warning);
+}
+
+.service {
+	fill: var(--color-flow-soft);
+	stroke: var(--color-flow);
+}
+
+.down {
+	fill: var(--color-danger);
+	stroke: var(--color-surface);
+}
+
+.selectedRing {
+	fill: none;
+	stroke: var(--color-ink);
+	stroke-width: 8;
+}
+
+.truckLabel {
+	composes: siteLabel from "./map.module.css";
+	font-size: 40px;
+	font-family: var(--font-mono);
+}
+
+.fix {
+	fill: var(--color-ink);
+	stroke: var(--color-surface);
+	stroke-width: 6;
+}
+
+.fixServed {
+	composes: fix;
+	fill: var(--color-muted-strong);
+	opacity: 0.6;
+}
+
+.fixHolding {
+	composes: fix;
+	fill: var(--color-warning);
+}
+
+.fixLabel {
+	composes: siteLabel from "./map.module.css";
+	font-size: 34px;
+	font-family: var(--font-mono);
+	font-weight: 500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.truck {
+		transition: none;
+	}
+}
+
+@media (max-width: 640px) {
+	.fixLabel {
+		display: none;
+	}
+}

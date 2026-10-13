@@ -1,0 +1,22 @@
+[project]
+name = "haul-api"
+version = "0.1.0"
+description = "FastAPI service: live dispatch state, decisions with reasons, KPIs, payload compliance, policy comparison and a WebSocket replay"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "haul-core",
+  "fastapi>=0.115",
+  "uvicorn>=0.32",
+  "websockets>=13",
+]
+
+[tool.uv.sources]
+haul-core = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.12,<0.13"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "haul_api"
+module-root = ""

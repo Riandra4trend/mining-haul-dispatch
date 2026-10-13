@@ -1,0 +1,636 @@
+{
+  "synthetic": true,
+  "note": "Synthetic data: simulated shifts on a fictional pit, not measurements from a real site.",
+  "replications": 10,
+  "shift_hours": 12.0,
+  "trucks": 24,
+  "seed": 2026,
+  "baseline": "fixed",
+  "elapsed_s": 15.37,
+  "runs": {
+    "fixed": [
+      {
+        "tonnes_per_hour": 6096.9,
+        "excavator_idle_pct": 8.45,
+        "queue_min_per_truck": 128.28,
+        "fuel_bay_wait_min": 3.97,
+        "payload_over_110_pct": 9.89,
+        "loaded_ramp_stops": 26.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 6698.7,
+        "excavator_idle_pct": 7.36,
+        "queue_min_per_truck": 96.15,
+        "fuel_bay_wait_min": 6.4,
+        "payload_over_110_pct": 11.58,
+        "loaded_ramp_stops": 25.0,
+        "coal_in_band_pct": 88.69
+      },
+      {
+        "tonnes_per_hour": 6768.2,
+        "excavator_idle_pct": 7.79,
+        "queue_min_per_truck": 89.0,
+        "fuel_bay_wait_min": 4.14,
+        "payload_over_110_pct": 10.6,
+        "loaded_ramp_stops": 23.0,
+        "coal_in_band_pct": 78.4
+      },
+      {
+        "tonnes_per_hour": 6756.3,
+        "excavator_idle_pct": 7.6,
+        "queue_min_per_truck": 90.07,
+        "fuel_bay_wait_min": 2.65,
+        "payload_over_110_pct": 10.41,
+        "loaded_ramp_stops": 22.0,
+        "coal_in_band_pct": 78.82
+      },
+      {
+        "tonnes_per_hour": 6915.5,
+        "excavator_idle_pct": 7.19,
+        "queue_min_per_truck": 66.31,
+        "fuel_bay_wait_min": 8.29,
+        "payload_over_110_pct": 9.28,
+        "loaded_ramp_stops": 30.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 6781.3,
+        "excavator_idle_pct": 7.43,
+        "queue_min_per_truck": 65.6,
+        "fuel_bay_wait_min": 10.44,
+        "payload_over_110_pct": 10.32,
+        "loaded_ramp_stops": 28.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 6888.9,
+        "excavator_idle_pct": 6.74,
+        "queue_min_per_truck": 63.25,
+        "fuel_bay_wait_min": 4.79,
+        "payload_over_110_pct": 12.51,
+        "loaded_ramp_stops": 26.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 6765.3,
+        "excavator_idle_pct": 9.26,
+        "queue_min_per_truck": 65.98,
+        "fuel_bay_wait_min": 9.56,
+        "payload_over_110_pct": 10.95,
+        "loaded_ramp_stops": 24.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 6932.7,
+        "excavator_idle_pct": 7.15,
+        "queue_min_per_truck": 65.4,
+        "fuel_bay_wait_min": 4.76,
+        "payload_over_110_pct": 9.14,
+        "loaded_ramp_stops": 34.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 6802.2,
+        "excavator_idle_pct": 7.24,
+        "queue_min_per_truck": 68.31,
+        "fuel_bay_wait_min": 6.59,
+        "payload_over_110_pct": 9.66,
+        "loaded_ramp_stops": 33.0,
+        "coal_in_band_pct": 100.0
+      }
+    ],
+    "dynamic": [
+      {
+        "tonnes_per_hour": 6427.2,
+        "excavator_idle_pct": 4.84,
+        "queue_min_per_truck": 122.29,
+        "fuel_bay_wait_min": 4.22,
+        "payload_over_110_pct": 9.73,
+        "loaded_ramp_stops": 21.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 6685.1,
+        "excavator_idle_pct": 10.22,
+        "queue_min_per_truck": 127.41,
+        "fuel_bay_wait_min": 7.38,
+        "payload_over_110_pct": 11.38,
+        "loaded_ramp_stops": 22.0,
+        "coal_in_band_pct": 85.03
+      },
+      {
+        "tonnes_per_hour": 7032.3,
+        "excavator_idle_pct": 6.55,
+        "queue_min_per_truck": 100.76,
+        "fuel_bay_wait_min": 4.14,
+        "payload_over_110_pct": 10.31,
+        "loaded_ramp_stops": 25.0,
+        "coal_in_band_pct": 77.28
+      },
+      {
+        "tonnes_per_hour": 6996.5,
+        "excavator_idle_pct": 7.35,
+        "queue_min_per_truck": 106.52,
+        "fuel_bay_wait_min": 2.83,
+        "payload_over_110_pct": 10.05,
+        "loaded_ramp_stops": 26.0,
+        "coal_in_band_pct": 89.69
+      },
+      {
+        "tonnes_per_hour": 7145.5,
+        "excavator_idle_pct": 5.14,
+        "queue_min_per_truck": 73.19,
+        "fuel_bay_wait_min": 8.78,
+        "payload_over_110_pct": 9.08,
+        "loaded_ramp_stops": 18.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 6987.1,
+        "excavator_idle_pct": 5.14,
+        "queue_min_per_truck": 71.03,
+        "fuel_bay_wait_min": 9.86,
+        "payload_over_110_pct": 9.9,
+        "loaded_ramp_stops": 34.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 7092.9,
+        "excavator_idle_pct": 5.07,
+        "queue_min_per_truck": 72.61,
+        "fuel_bay_wait_min": 4.53,
+        "payload_over_110_pct": 12.15,
+        "loaded_ramp_stops": 36.0,
+        "coal_in_band_pct": 83.48
+      },
+      {
+        "tonnes_per_hour": 6944.3,
+        "excavator_idle_pct": 7.54,
+        "queue_min_per_truck": 73.7,
+        "fuel_bay_wait_min": 9.0,
+        "payload_over_110_pct": 10.66,
+        "loaded_ramp_stops": 29.0,
+        "coal_in_band_pct": 81.64
+      },
+      {
+        "tonnes_per_hour": 7186.0,
+        "excavator_idle_pct": 5.45,
+        "queue_min_per_truck": 72.28,
+        "fuel_bay_wait_min": 4.46,
+        "payload_over_110_pct": 8.92,
+        "loaded_ramp_stops": 18.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 7023.8,
+        "excavator_idle_pct": 5.69,
+        "queue_min_per_truck": 78.96,
+        "fuel_bay_wait_min": 7.06,
+        "payload_over_110_pct": 9.57,
+        "loaded_ramp_stops": 23.0,
+        "coal_in_band_pct": 91.78
+      }
+    ],
+    "dynamic_fuel_ramp": [
+      {
+        "tonnes_per_hour": 6411.6,
+        "excavator_idle_pct": 4.91,
+        "queue_min_per_truck": 120.96,
+        "fuel_bay_wait_min": 0.09,
+        "payload_over_110_pct": 9.75,
+        "loaded_ramp_stops": 0.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 6707.3,
+        "excavator_idle_pct": 10.0,
+        "queue_min_per_truck": 125.08,
+        "fuel_bay_wait_min": 0.06,
+        "payload_over_110_pct": 11.34,
+        "loaded_ramp_stops": 1.0,
+        "coal_in_band_pct": 85.35
+      },
+      {
+        "tonnes_per_hour": 7031.4,
+        "excavator_idle_pct": 6.65,
+        "queue_min_per_truck": 96.22,
+        "fuel_bay_wait_min": 0.05,
+        "payload_over_110_pct": 10.2,
+        "loaded_ramp_stops": 0.0,
+        "coal_in_band_pct": 85.25
+      },
+      {
+        "tonnes_per_hour": 6975.1,
+        "excavator_idle_pct": 7.71,
+        "queue_min_per_truck": 102.64,
+        "fuel_bay_wait_min": 0.09,
+        "payload_over_110_pct": 10.2,
+        "loaded_ramp_stops": 0.0,
+        "coal_in_band_pct": 90.23
+      },
+      {
+        "tonnes_per_hour": 7178.6,
+        "excavator_idle_pct": 4.93,
+        "queue_min_per_truck": 70.74,
+        "fuel_bay_wait_min": 0.11,
+        "payload_over_110_pct": 9.25,
+        "loaded_ramp_stops": 0.0,
+        "coal_in_band_pct": 73.67
+      },
+      {
+        "tonnes_per_hour": 6970.1,
+        "excavator_idle_pct": 5.14,
+        "queue_min_per_truck": 74.15,
+        "fuel_bay_wait_min": 0.16,
+        "payload_over_110_pct": 9.82,
+        "loaded_ramp_stops": 0.0,
+        "coal_in_band_pct": 91.82
+      },
+      {
+        "tonnes_per_hour": 7092.5,
+        "excavator_idle_pct": 5.24,
+        "queue_min_per_truck": 69.67,
+        "fuel_bay_wait_min": 0.04,
+        "payload_over_110_pct": 12.15,
+        "loaded_ramp_stops": 0.0,
+        "coal_in_band_pct": 91.86
+      },
+      {
+        "tonnes_per_hour": 6991.3,
+        "excavator_idle_pct": 7.61,
+        "queue_min_per_truck": 73.26,
+        "fuel_bay_wait_min": 0.08,
+        "payload_over_110_pct": 10.7,
+        "loaded_ramp_stops": 0.0,
+        "coal_in_band_pct": 82.95
+      },
+      {
+        "tonnes_per_hour": 7164.3,
+        "excavator_idle_pct": 5.45,
+        "queue_min_per_truck": 72.08,
+        "fuel_bay_wait_min": 0.12,
+        "payload_over_110_pct": 9.05,
+        "loaded_ramp_stops": 0.0,
+        "coal_in_band_pct": 100.0
+      },
+      {
+        "tonnes_per_hour": 7039.0,
+        "excavator_idle_pct": 5.51,
+        "queue_min_per_truck": 78.75,
+        "fuel_bay_wait_min": 0.07,
+        "payload_over_110_pct": 9.55,
+        "loaded_ramp_stops": 0.0,
+        "coal_in_band_pct": 94.93
+      }
+    ]
+  },
+  "policies": [
+    {
+      "policy": "fixed",
+      "kpis": {
+        "tonnes_per_hour": {
+          "mean": 6740.6,
+          "low": 6569.867,
+          "high": 6911.333,
+          "sd": 238.668,
+          "n": 10
+        },
+        "excavator_idle_pct": {
+          "mean": 7.621,
+          "low": 7.097,
+          "high": 8.145,
+          "sd": 0.733,
+          "n": 10
+        },
+        "queue_min_per_truck": {
+          "mean": 79.835,
+          "low": 64.762,
+          "high": 94.908,
+          "sd": 21.07,
+          "n": 10
+        },
+        "fuel_bay_wait_min": {
+          "mean": 6.159,
+          "low": 4.317,
+          "high": 8.001,
+          "sd": 2.575,
+          "n": 10
+        },
+        "payload_over_110_pct": {
+          "mean": 10.434,
+          "low": 9.686,
+          "high": 11.182,
+          "sd": 1.045,
+          "n": 10
+        },
+        "loaded_ramp_stops": {
+          "mean": 27.1,
+          "low": 24.171,
+          "high": 30.029,
+          "sd": 4.095,
+          "n": 10
+        },
+        "coal_in_band_pct": {
+          "mean": 94.591,
+          "low": 88.059,
+          "high": 101.123,
+          "sd": 9.132,
+          "n": 10
+        }
+      }
+    },
+    {
+      "policy": "dynamic",
+      "kpis": {
+        "tonnes_per_hour": {
+          "mean": 6952.07,
+          "low": 6787.975,
+          "high": 7116.165,
+          "sd": 229.39,
+          "n": 10
+        },
+        "excavator_idle_pct": {
+          "mean": 6.299,
+          "low": 5.095,
+          "high": 7.503,
+          "sd": 1.683,
+          "n": 10
+        },
+        "queue_min_per_truck": {
+          "mean": 89.875,
+          "low": 73.92,
+          "high": 105.83,
+          "sd": 22.304,
+          "n": 10
+        },
+        "fuel_bay_wait_min": {
+          "mean": 6.226,
+          "low": 4.452,
+          "high": 8.0,
+          "sd": 2.48,
+          "n": 10
+        },
+        "payload_over_110_pct": {
+          "mean": 10.175,
+          "low": 9.458,
+          "high": 10.892,
+          "sd": 1.002,
+          "n": 10
+        },
+        "loaded_ramp_stops": {
+          "mean": 25.2,
+          "low": 20.767,
+          "high": 29.633,
+          "sd": 6.197,
+          "n": 10
+        },
+        "coal_in_band_pct": {
+          "mean": 90.89,
+          "low": 84.607,
+          "high": 97.173,
+          "sd": 8.783,
+          "n": 10
+        }
+      }
+    },
+    {
+      "policy": "dynamic_fuel_ramp",
+      "kpis": {
+        "tonnes_per_hour": {
+          "mean": 6956.12,
+          "low": 6790.198,
+          "high": 7122.042,
+          "sd": 231.943,
+          "n": 10
+        },
+        "excavator_idle_pct": {
+          "mean": 6.315,
+          "low": 5.119,
+          "high": 7.511,
+          "sd": 1.671,
+          "n": 10
+        },
+        "queue_min_per_truck": {
+          "mean": 88.355,
+          "low": 73.042,
+          "high": 103.668,
+          "sd": 21.406,
+          "n": 10
+        },
+        "fuel_bay_wait_min": {
+          "mean": 0.087,
+          "low": 0.061,
+          "high": 0.113,
+          "sd": 0.036,
+          "n": 10
+        },
+        "payload_over_110_pct": {
+          "mean": 10.201,
+          "low": 9.512,
+          "high": 10.89,
+          "sd": 0.963,
+          "n": 10
+        },
+        "loaded_ramp_stops": {
+          "mean": 0.1,
+          "low": -0.126,
+          "high": 0.326,
+          "sd": 0.316,
+          "n": 10
+        },
+        "coal_in_band_pct": {
+          "mean": 89.606,
+          "low": 83.813,
+          "high": 95.399,
+          "sd": 8.098,
+          "n": 10
+        }
+      }
+    }
+  ],
+  "differences": [
+    {
+      "policy": "dynamic",
+      "baseline": "fixed",
+      "kpi": "tonnes_per_hour",
+      "interval": {
+        "mean": 211.47,
+        "low": 147.615,
+        "high": 275.325,
+        "sd": 89.263,
+        "n": 10
+      },
+      "conclusive": true
+    },
+    {
+      "policy": "dynamic",
+      "baseline": "fixed",
+      "kpi": "excavator_idle_pct",
+      "interval": {
+        "mean": -1.322,
+        "low": -2.534,
+        "high": -0.11,
+        "sd": 1.694,
+        "n": 10
+      },
+      "conclusive": true
+    },
+    {
+      "policy": "dynamic",
+      "baseline": "fixed",
+      "kpi": "queue_min_per_truck",
+      "interval": {
+        "mean": 10.04,
+        "low": 3.301,
+        "high": 16.779,
+        "sd": 9.421,
+        "n": 10
+      },
+      "conclusive": true
+    },
+    {
+      "policy": "dynamic",
+      "baseline": "fixed",
+      "kpi": "fuel_bay_wait_min",
+      "interval": {
+        "mean": 0.067,
+        "low": -0.293,
+        "high": 0.427,
+        "sd": 0.503,
+        "n": 10
+      },
+      "conclusive": false
+    },
+    {
+      "policy": "dynamic",
+      "baseline": "fixed",
+      "kpi": "payload_over_110_pct",
+      "interval": {
+        "mean": -0.259,
+        "low": -0.333,
+        "high": -0.185,
+        "sd": 0.103,
+        "n": 10
+      },
+      "conclusive": true
+    },
+    {
+      "policy": "dynamic",
+      "baseline": "fixed",
+      "kpi": "loaded_ramp_stops",
+      "interval": {
+        "mean": -1.9,
+        "low": -8.113,
+        "high": 4.313,
+        "sd": 8.685,
+        "n": 10
+      },
+      "conclusive": false
+    },
+    {
+      "policy": "dynamic",
+      "baseline": "fixed",
+      "kpi": "coal_in_band_pct",
+      "interval": {
+        "mean": -3.701,
+        "low": -9.889,
+        "high": 2.487,
+        "sd": 8.65,
+        "n": 10
+      },
+      "conclusive": false
+    },
+    {
+      "policy": "dynamic_fuel_ramp",
+      "baseline": "fixed",
+      "kpi": "tonnes_per_hour",
+      "interval": {
+        "mean": 215.52,
+        "low": 157.66,
+        "high": 273.38,
+        "sd": 80.883,
+        "n": 10
+      },
+      "conclusive": true
+    },
+    {
+      "policy": "dynamic_fuel_ramp",
+      "baseline": "fixed",
+      "kpi": "excavator_idle_pct",
+      "interval": {
+        "mean": -1.306,
+        "low": -2.497,
+        "high": -0.115,
+        "sd": 1.665,
+        "n": 10
+      },
+      "conclusive": true
+    },
+    {
+      "policy": "dynamic_fuel_ramp",
+      "baseline": "fixed",
+      "kpi": "queue_min_per_truck",
+      "interval": {
+        "mean": 8.52,
+        "low": 2.143,
+        "high": 14.897,
+        "sd": 8.915,
+        "n": 10
+      },
+      "conclusive": true
+    },
+    {
+      "policy": "dynamic_fuel_ramp",
+      "baseline": "fixed",
+      "kpi": "fuel_bay_wait_min",
+      "interval": {
+        "mean": -6.072,
+        "low": -7.902,
+        "high": -4.242,
+        "sd": 2.558,
+        "n": 10
+      },
+      "conclusive": true
+    },
+    {
+      "policy": "dynamic_fuel_ramp",
+      "baseline": "fixed",
+      "kpi": "payload_over_110_pct",
+      "interval": {
+        "mean": -0.233,
+        "low": -0.34,
+        "high": -0.126,
+        "sd": 0.15,
+        "n": 10
+      },
+      "conclusive": true
+    },
+    {
+      "policy": "dynamic_fuel_ramp",
+      "baseline": "fixed",
+      "kpi": "loaded_ramp_stops",
+      "interval": {
+        "mean": -27.0,
+        "low": -29.978,
+        "high": -24.022,
+        "sd": 4.163,
+        "n": 10
+      },
+      "conclusive": true
+    },
+    {
+      "policy": "dynamic_fuel_ramp",
+      "baseline": "fixed",
+      "kpi": "coal_in_band_pct",
+      "interval": {
+        "mean": -4.985,
+        "low": -12.831,
+        "high": 2.861,
+        "sd": 10.968,
+        "n": 10
+      },
+      "conclusive": false
+    }
+  ]
+}

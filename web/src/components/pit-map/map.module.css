@@ -1,0 +1,193 @@
+.map {
+	width: 100%;
+	height: 100%;
+	display: block;
+	background: var(--color-sand);
+	border-radius: 0 0 var(--radius-3) var(--radius-3);
+}
+
+.area {
+	stroke-linejoin: round;
+}
+
+.pit {
+	fill: var(--color-pit);
+	stroke: var(--color-bench);
+	stroke-width: 6;
+}
+
+.contour {
+	fill: none;
+	stroke: var(--color-bench);
+	stroke-width: 4;
+}
+
+.bench {
+	fill: var(--color-bench);
+	opacity: 0.55;
+}
+
+.dump {
+	fill: url(#hatch);
+	stroke: var(--color-road-edge);
+	stroke-width: 5;
+}
+
+.stockpile {
+	fill: var(--color-coal);
+	opacity: 0.85;
+}
+
+.water {
+	fill: var(--color-water);
+}
+
+.workshop {
+	fill: var(--color-sand-deep);
+	stroke: var(--color-road-edge);
+	stroke-width: 4;
+	stroke-dasharray: 18 12;
+}
+
+.areaLabel {
+	fill: var(--color-muted-strong);
+	font-size: 46px;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	pointer-events: none;
+}
+
+.roadEdge {
+	fill: none;
+	stroke: var(--color-road-edge);
+	stroke-width: 36;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.roadSurface {
+	fill: none;
+	stroke: var(--color-road);
+	stroke-width: 26;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.laneEdge {
+	composes: roadEdge;
+	stroke-width: 22;
+}
+
+.laneSurface {
+	composes: roadSurface;
+	stroke-width: 14;
+}
+
+.laneMark {
+	fill: none;
+	stroke: var(--color-warning);
+	stroke-width: 5;
+	stroke-dasharray: 22 16;
+}
+
+.laneBusyUp {
+	fill: none;
+	stroke: var(--color-primary);
+	stroke-width: 10;
+	stroke-linecap: round;
+	opacity: 0.8;
+}
+
+.laneBusyDown {
+	composes: laneBusyUp;
+	stroke: var(--color-ink);
+}
+
+.congestionWatch {
+	fill: none;
+	stroke: var(--color-warning);
+	stroke-width: 44;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	opacity: 0.45;
+}
+
+.congestionJam {
+	composes: congestionWatch;
+	stroke: var(--color-danger);
+	opacity: 0.55;
+}
+
+.bay {
+	fill: var(--color-surface);
+	stroke: var(--color-warning);
+	stroke-width: 6;
+}
+
+.flow {
+	fill: none;
+	stroke: var(--color-flow);
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	opacity: 0.78;
+}
+
+.siteRing {
+	fill: var(--color-surface);
+	stroke: var(--color-ink);
+	stroke-width: 7;
+}
+
+.siteLoading {
+	stroke: var(--color-flow);
+}
+
+.siteIdle {
+	stroke: var(--color-warning);
+	stroke-dasharray: 16 10;
+}
+
+.siteDown {
+	stroke: var(--color-danger);
+	fill: var(--color-danger-soft);
+}
+
+.siteGlyph {
+	fill: var(--color-ink);
+}
+
+.siteLabel {
+	fill: var(--color-ink);
+	font-size: 50px;
+	font-weight: 700;
+	paint-order: stroke;
+	stroke: var(--color-sand);
+	stroke-width: 12px;
+	stroke-linejoin: round;
+}
+
+.siteSub {
+	composes: siteLabel;
+	font-size: 36px;
+	font-weight: 500;
+	fill: var(--color-muted-strong);
+}
+
+.badge {
+	fill: var(--color-warning);
+}
+
+.badgeText {
+	fill: var(--color-surface);
+	font-family: var(--font-mono);
+	font-size: 40px;
+	font-weight: 600;
+}
+
+@media (max-width: 640px) {
+	.areaLabel,
+	.siteSub {
+		display: none;
+	}
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mining-haul-dispatch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mining Haul Dispatch prototype. This version is the single product version of every component",
+  "scripts": {
+    "setup": "uv sync && npm --prefix web install",
+    "version": "node -p \"require('./package.json').version\"",
+    "test": "npm run test:py && npm run test:web",
+    "test:py": "uv run pytest",
+    "test:web": "npm --prefix web run test",
+    "lint": "npm run lint:py && npm run lint:web",
+    "lint:py": "uv run ruff check core api && uv run ruff format --check core api",
+    "lint:web": "npm --prefix web run lint",
+    "typecheck": "uv run mypy && npm --prefix web run typecheck",
+    "check": "npm run lint && npm run typecheck",
+    "build": "npm --prefix web run build",
+    "ci": "npm run check && npm run test && npm run build",
+    "api": "uv run uvicorn haul_api.main:app --host 127.0.0.1 --port 8000 --no-access-log",
+    "web": "npm --prefix web run dev",
+    "plan": "uv run haul-sim plan --out data/plan.json",
+    "compare": "uv run haul-sim compare --replications 10 --out data/comparison.json",
+    "results": "uv run haul-sim compare --replications 10 --out docs/results/comparison-r10-s2026-h12.json && uv run haul-sim compare --ablation --replications 10 --out docs/results/ablation-r10-s2026-h12.json && uv run haul-sim compare --trucks 20 --replications 10 --out docs/results/fleet-t20-r10-s2026-h12.json && uv run haul-sim compare --trucks 28 --replications 10 --out docs/results/fleet-t28-r10-s2026-h12.json",
+    "screenshots": "npm --prefix web run screenshots",
+    "compose:check": "docker compose config --quiet"
+  }
+}

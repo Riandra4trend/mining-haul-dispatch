@@ -1,0 +1,107 @@
+.kpis {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: var(--space-3);
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 380px;
+	gap: var(--space-4);
+	align-items: start;
+}
+
+.mapBox {
+	aspect-ratio: 1600 / 1020;
+	width: 100%;
+}
+
+.side {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+	min-width: 0;
+}
+
+.feed {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	max-height: 380px;
+	overflow-y: auto;
+}
+
+.feedItem {
+	border-bottom: 1px solid var(--color-sand-line);
+}
+
+.feedButton {
+	width: 100%;
+	background: none;
+	border: none;
+	text-align: left;
+	padding: var(--space-2) var(--space-4);
+	display: grid;
+	grid-template-columns: 54px 58px minmax(0, 1fr);
+	gap: var(--space-2);
+	align-items: center;
+}
+
+.feedButton:hover {
+	background: var(--color-surface-muted);
+}
+
+.time {
+	font-family: var(--font-mono);
+	font-size: var(--text-xs);
+	color: var(--color-muted);
+}
+
+.truckId {
+	font-family: var(--font-mono);
+	font-weight: 600;
+	font-size: var(--text-sm);
+}
+
+.summary {
+	font-size: var(--text-sm);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.reason {
+	padding: 0 var(--space-4) var(--space-3);
+	font-size: var(--text-sm);
+	color: var(--color-ink);
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+}
+
+.link {
+	color: var(--color-primary);
+	font-weight: 600;
+	text-decoration: none;
+	font-size: var(--text-sm);
+}
+
+@media (max-width: 1280px) {
+	.kpis {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+
+	.grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media (max-width: 640px) {
+	.kpis {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.mapBox {
+		aspect-ratio: 1 / 1;
+	}
+}
